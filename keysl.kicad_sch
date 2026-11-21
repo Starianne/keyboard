@@ -1661,7 +1661,7 @@
 		)
 		(uuid "03f02a0e-1447-4228-af36-46d78f282f9c")
 	)
-	(label "COLUMN 5"
+	(label "COL 5"
 		(at 167.64 25.4 90)
 		(effects
 			(font
@@ -1681,7 +1681,7 @@
 		)
 		(uuid "16e3c8cb-1d8b-4987-8af6-3b226bd5f257")
 	)
-	(label "COLUMN 1"
+	(label "COL 1"
 		(at 55.88 25.4 90)
 		(effects
 			(font
@@ -1701,7 +1701,7 @@
 		)
 		(uuid "1f8d5a7e-d076-43b6-8db1-075e6837bc31")
 	)
-	(label "COLUMN 0"
+	(label "COL 0"
 		(at 29.21 25.4 90)
 		(effects
 			(font
@@ -1711,7 +1711,7 @@
 		)
 		(uuid "2916e889-6af6-4b80-83f9-e980ef1e4e0e")
 	)
-	(label "COLUMN 2"
+	(label "COL 2"
 		(at 85.09 25.4 90)
 		(effects
 			(font
@@ -1741,7 +1741,7 @@
 		)
 		(uuid "792be90c-692f-450f-adfe-c67962008b63")
 	)
-	(label "COLUMN 4"
+	(label "COL 4"
 		(at 140.97 25.4 90)
 		(effects
 			(font
@@ -1751,7 +1751,7 @@
 		)
 		(uuid "7ea41f79-7d1b-4f84-9bc0-d47140f40656")
 	)
-	(label "COLUMN 3"
+	(label "COL 3"
 		(at 111.76 25.4 90)
 		(effects
 			(font
@@ -1761,7 +1761,7 @@
 		)
 		(uuid "9a324305-4999-44de-8a8a-b48f3645417d")
 	)
-	(label "COLUMN 6"
+	(label "COL 6"
 		(at 204.47 83.82 90)
 		(effects
 			(font
@@ -1771,7 +1771,7 @@
 		)
 		(uuid "a57c53e0-f910-4bf4-a488-d458eb2f6bf7")
 	)
-	(label "COLUMN 7"
+	(label "COL 7"
 		(at 233.68 83.82 90)
 		(effects
 			(font

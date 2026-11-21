@@ -1761,7 +1761,7 @@
 		)
 		(uuid "fffacceb-dd5b-4450-8849-43f28d3441aa")
 	)
-	(label "ROW3"
+	(label "ROW 2"
 		(at 278.13 81.28 180)
 		(effects
 			(font
@@ -1771,7 +1771,7 @@
 		)
 		(uuid "06f9f0b8-58b9-451e-b907-861dde39f7d0")
 	)
-	(label "ROW4"
+	(label "ROW 3"
 		(at 278.13 101.6 180)
 		(effects
 			(font
@@ -1781,7 +1781,7 @@
 		)
 		(uuid "0c38bcea-727c-40c5-8c80-d28884d10268")
 	)
-	(label "ROW5"
+	(label "ROW 4"
 		(at 251.46 127 180)
 		(effects
 			(font
@@ -1791,7 +1791,7 @@
 		)
 		(uuid "35591dcd-e3b4-460a-b479-486c5230ec82")
 	)
-	(label "COL1"
+	(label "COL 0"
 		(at 251.46 20.32 90)
 		(effects
 			(font
@@ -1801,7 +1801,7 @@
 		)
 		(uuid "38534f5f-16cf-4fdd-90e3-4f6d9aa2624e")
 	)
-	(label "COL5"
+	(label "COL 4"
 		(at 139.7 20.32 90)
 		(effects
 			(font
@@ -1811,7 +1811,7 @@
 		)
 		(uuid "59bd2429-2799-4dde-b7b6-62246012eeaf")
 	)
-	(label "COL4"
+	(label "COL 3"
 		(at 168.91 20.32 90)
 		(effects
 			(font
@@ -1821,7 +1821,7 @@
 		)
 		(uuid "6400366b-d0d1-4ee6-9d0c-1671e60b9f76")
 	)
-	(label "COL8"
+	(label "COL 7"
 		(at 69.85 78.74 90)
 		(effects
 			(font
@@ -1831,7 +1831,7 @@
 		)
 		(uuid "864e2d99-b117-4e20-bb1d-06b763f58b78")
 	)
-	(label "COL6"
+	(label "COL 5"
 		(at 113.03 20.32 90)
 		(effects
 			(font
@@ -1841,7 +1841,7 @@
 		)
 		(uuid "9730f69c-3cda-449a-8898-361ed8cb647c")
 	)
-	(label "ROW6"
+	(label "ROW 5"
 		(at 223.52 147.32 180)
 		(effects
 			(font
@@ -1851,7 +1851,7 @@
 		)
 		(uuid "9aa2a008-41e3-40b0-861a-502cfcec133a")
 	)
-	(label "COL2"
+	(label "COL 1"
 		(at 224.79 20.32 90)
 		(effects
 			(font
@@ -1861,7 +1861,7 @@
 		)
 		(uuid "a3735c67-6dcd-458d-910b-c54bc966845d")
 	)
-	(label "COL3"
+	(label "COL 2"
 		(at 195.58 20.32 90)
 		(effects
 			(font
@@ -1871,7 +1871,7 @@
 		)
 		(uuid "b2cb044c-5202-46c2-8f26-c00bca1910b5")
 	)
-	(label "COL7"
+	(label "COL 6"
 		(at 92.71 78.74 90)
 		(effects
 			(font
@@ -1881,7 +1881,7 @@
 		)
 		(uuid "b3b91ae5-f858-48c7-80b6-2088dab2ce1a")
 	)
-	(label "ROW2"
+	(label "ROW 1"
 		(at 278.13 59.69 180)
 		(effects
 			(font
@@ -1891,7 +1891,7 @@
 		)
 		(uuid "d3a65f13-4795-4bf5-b11c-1e4c1b7cc169")
 	)
-	(label "ROW1"
+	(label "ROW 0"
 		(at 278.13 39.37 180)
 		(effects
 			(font
