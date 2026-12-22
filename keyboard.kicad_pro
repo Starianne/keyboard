@@ -670,7 +670,7 @@
         "uuid": "e2ca8da6-8ad0-4347-b059-71e8e167ff99"
       }
     ],
-    "used_designators": "#PWR1-88,2.2inchLCD1,C1-64,D1-128,J1,S1-8,SW1-76,U1-2",
+    "used_designators": "#PWR1-118,2.2inchLCD1,C1-68,D1-131,J1-2,P1,Q1,R1-3,R6-8,S1-8,SW1-76,U1-5,shottkeydiode1",
     "variants": []
   },
   "sheets": [

@@ -1190,6 +1190,10 @@
 		(color 0 0 0 0)
 		(uuid "fbbf2069-9aca-48e2-b498-ed5805eb8a67")
 	)
+	(no_connect
+		(at 104.14 320.04)
+		(uuid "19a3bcab-f16e-4bab-99d9-3cdba092a66c")
+	)
 	(wire
 		(pts
 			(xy 179.07 134.62) (xy 182.88 134.62)
@@ -3389,16 +3393,6 @@
 			(justify left bottom)
 		)
 		(uuid "3597fd6e-bca8-4945-9e93-67c156972cb0")
-	)
-	(label "DOUT6"
-		(at 104.14 320.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "43b7e458-8987-4689-8b7e-8dace19ae2e1")
 	)
 	(label "DOUT3"
 		(at 257.81 146.05 0)
